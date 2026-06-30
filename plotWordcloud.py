@@ -15,7 +15,7 @@ def generate_wordcloud(text, output_name="alice.png", full=False, width=1600, he
     '''
     # 设置显示方式
     d=path.dirname(__file__)
-    font_path=path.join(d,"font//AlibabaPuHuiTi-3-55-Regular.ttf")  # 阿里巴巴普惠体 3.0
+    font_path=path.join(d,"font//AlibabaPuHuiTi-3-85-Bold.ttf")  # 阿里巴巴普惠体 3.0 85 Bold（加粗）
     stopwords = set(STOPWORDS)
 
     if full:
